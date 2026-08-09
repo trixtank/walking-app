@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Walking App",
+    "slug": "walking-app",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "walkingapp",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      [
+        "expo-sensors",
+        {
+          "motionPermission": "Allow Walking App to count your steps."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMotionUsageDescription": "Walking App uses motion data to count your steps."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACTIVITY_RECOGNITION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#F7FAF4"
+      }
+    }
+  }
+}
